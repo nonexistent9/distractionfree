@@ -1,0 +1,6 @@
+/* Styles for content script injected elements */
+#df-highlight-overlay,
+#df-tooltip {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif !important;
+}
+

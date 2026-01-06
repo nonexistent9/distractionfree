@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "DistractionFree Screenshot Helper",
+  "version": "1.0.0",
+  "description": "Remove unwanted elements from webpages for cleaner screenshots",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "DistractionFree"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
+

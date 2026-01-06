@@ -1,0 +1,44 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build files
+*.crx
+*.pem
+*.zip
+dist/
+build/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Node (in case someone adds build tools)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Test files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated icons (optional - remove this line if you want to commit icons)
+# icon*.png
+
