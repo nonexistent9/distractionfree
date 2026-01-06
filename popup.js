@@ -19,8 +19,7 @@ async function sendMessage(action, data = {}) {
 function showStatus(message, isError = false) {
   const status = document.getElementById('status');
   status.textContent = message;
-  status.className = 'status show';
-  status.style.color = isError ? '#f5576c' : '#667eea';
+  status.className = 'status show' + (isError ? ' error' : ' success');
   
   setTimeout(() => {
     status.classList.remove('show');
@@ -35,12 +34,12 @@ togglePickerBtn.addEventListener('click', async () => {
   pickerActive = !pickerActive;
   
   if (pickerActive) {
-    togglePickerBtn.textContent = 'Stop Element Picker';
+    togglePickerBtn.innerHTML = '<span class="btn-icon">✕</span><span class="btn-text">Stop Picker</span>';
     togglePickerBtn.classList.add('active');
     await sendMessage('startPicker');
     showStatus('Element picker activated. Click elements to remove them.');
   } else {
-    togglePickerBtn.textContent = 'Start Element Picker';
+    togglePickerBtn.innerHTML = '<span class="btn-icon">⌖</span><span class="btn-text">Element Picker</span>';
     togglePickerBtn.classList.remove('active');
     await sendMessage('stopPicker');
     showStatus('Element picker deactivated.');
@@ -95,7 +94,7 @@ document.getElementById('restoreAll').addEventListener('click', async () => {
   if (result) {
     showStatus(`Restored ${result.count} element(s)`);
     pickerActive = false;
-    togglePickerBtn.textContent = 'Start Element Picker';
+    togglePickerBtn.innerHTML = '<span class="btn-icon">⌖</span><span class="btn-text">Element Picker</span>';
     togglePickerBtn.classList.remove('active');
   }
 });

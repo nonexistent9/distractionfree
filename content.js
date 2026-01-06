@@ -9,12 +9,12 @@ const highlightOverlay = document.createElement('div');
 highlightOverlay.id = 'df-highlight-overlay';
 highlightOverlay.style.cssText = `
   position: absolute;
-  border: 3px solid #667eea;
-  background: rgba(102, 126, 234, 0.1);
+  border: 2px solid #1a73e8;
+  background: rgba(26, 115, 232, 0.08);
   pointer-events: none;
   z-index: 999999;
   display: none;
-  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.3);
+  box-shadow: 0 0 0 1px rgba(26, 115, 232, 0.2), 0 2px 8px rgba(0, 0, 0, 0.15);
   transition: all 0.1s ease;
 `;
 
@@ -23,17 +23,19 @@ const tooltip = document.createElement('div');
 tooltip.id = 'df-tooltip';
 tooltip.style.cssText = `
   position: absolute;
-  background: #333;
-  color: white;
-  padding: 6px 10px;
+  background: #202124;
+  color: #ffffff;
+  padding: 4px 8px;
   border-radius: 4px;
-  font-size: 12px;
-  font-family: monospace;
+  font-size: 11px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 500;
   pointer-events: none;
   z-index: 1000000;
   display: none;
   white-space: nowrap;
-  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.02em;
 `;
 
 document.body.appendChild(highlightOverlay);
